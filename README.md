@@ -1,5 +1,7 @@
 # (Project) ContribuTrack — IoT & AI Contribution Analytics
 
+[![CI](https://github.com/kasanket64-prog/contributrack/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/kasanket64-prog/contributrack/actions/workflows/ci.yml)
+
 ContribuTrack is a team-workspace prototype combining session records, document metrics and device observations with contribution scoring. Scores are indicators for review, not validated measures of individual effort or fairness.
 
 ## Product design and research
