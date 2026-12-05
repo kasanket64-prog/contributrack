@@ -1,6 +1,15 @@
-# (Project) ContribuTrack — Team Contribution Analytics
+# (Project) ContribuTrack — IoT & AI Contribution Analytics
 
 ContribuTrack is a team-workspace prototype combining session records, document metrics and device observations with contribution scoring. Scores are indicators for review, not validated measures of individual effort or fairness.
+
+## Product design and research
+
+ContribuTrack originated as a portable device and web application concept for reviewing participation in group activities. The current software includes a local demo and a device-observation interface; physical hardware integration has not been verified.
+
+- [Hardware concept and architecture](docs/hardware-design.md)
+- [Original user journey](docs/user-journey.md)
+- [Preliminary user testing](research/user-testing.md)
+- [Security and responsible data handling](SECURITY.md)
 
 ## Quick Start (Zero-Config Local Demo Mode)
 
