@@ -2,6 +2,46 @@
 
 ContribuTrack is a team-workspace prototype combining session records, document metrics and device observations with contribution scoring. Scores are indicators for review, not validated measures of individual effort or fairness.
 
+
+## Problem and product scope
+
+Team projects often leave contribution records scattered across documents, meetings and informal recollections. ContribuTrack provides a workspace for collecting those records and reviewing indicators together. It does not establish objective effort or fairness from voice, facial expression or presence.
+
+| Module | Purpose |
+| --- | --- |
+| Workspace and members | Organize participants and shared project context |
+| Sessions | Record group activity and session history |
+| Documents | Review document-related evidence and metrics |
+| Device workspace | Inspect simulated IoT observations and device records |
+| Dashboard | Review contribution indicators and summaries |
+| Settings | Configure the workspace and reset local demo data |
+
+## Hardware and software boundary
+
+```mermaid
+flowchart LR
+    H[Proposed camera and sensor device] -.-> I[Device data interface]
+    S[Device simulator] --> I
+    I --> B[Backend or local demo]
+    D[Document evidence] --> B
+    B --> R[Contribution indicators]
+    R --> U[Human review]
+```
+
+The physical device design is documented separately in [hardware design](docs/hardware-design.md). The simulator is not proof of a working physical integration.
+
+## Technology and repository map
+
+| Area | Implementation |
+| --- | --- |
+| User interface | React, TypeScript, Vite, Tailwind CSS |
+| Local mode | Browser storage and simulated observations |
+| Connected mode | Supabase database, authentication and edge functions |
+| Analysis | Deterministic scoring with optional AI providers |
+| Tests | Vitest, TypeScript and ESLint |
+
+The application source is under src/, database migrations and edge functions under supabase/, and research and hardware notes under research/ and docs/. The [preliminary study](research/user-testing.md) records historical findings from five participants, with methodological limitations. The [user journey](docs/user-journey.md) describes the original design intent. See [Actions](https://github.com/kasanket64-prog/contributrack/actions) for actual CI results. Dependency remediation remains open; avoid untrusted documents until the relevant security issues are addressed.
+
 ## Product design and research
 
 ContribuTrack originated as a portable device and web application concept for reviewing participation in group activities. The current software includes a local demo and a device-observation interface; physical hardware integration has not been verified.
