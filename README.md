@@ -3,6 +3,25 @@
 ContribuTrack is a team-workspace prototype combining session records, document metrics and device observations with contribution scoring. Scores are indicators for review, not validated measures of individual effort or fairness.
 
 
+## At a glance
+
+| Question | Answer |
+| --- | --- |
+| What does it demonstrate? | A reviewable record of team activity from multiple evidence sources |
+| Can I run it without credentials? | Yes, the local browser demo is the recommended evaluation path |
+| Is the IoT device verified? | No; the hardware concept and software simulator are separate |
+| Are scores objective measures of effort? | No; they are review indicators with important validity limitations |
+
+## Contents
+
+- [Problem and product scope](#problem-and-product-scope)
+- [Interviewer walkthrough](#interviewer-walkthrough)
+- [Hardware and software boundary](#hardware-and-software-boundary)
+- [Technology and repository map](#technology-and-repository-map)
+- [Quick start](#quick-start-zero-config-local-demo-mode)
+- [Architecture](#architecture)
+- [Verification and limitations](#verification-and-limitations)
+
 ## Problem and product scope
 
 Team projects often leave contribution records scattered across documents, meetings and informal recollections. ContribuTrack provides a workspace for collecting those records and reviewing indicators together. It does not establish objective effort or fairness from voice, facial expression or presence.
@@ -15,6 +34,25 @@ Team projects often leave contribution records scattered across documents, meeti
 | Device workspace | Inspect simulated IoT observations and device records |
 | Dashboard | Review contribution indicators and summaries |
 | Settings | Configure the workspace and reset local demo data |
+
+## Interviewer walkthrough
+
+1. Start the local demo using the commands below and choose Quick Demo Sign In.
+2. Inspect the seeded team workspace and session records.
+3. Review document evidence and simulated device observations.
+4. Compare the dashboard indicators with their underlying records; do not interpret a score as verified effort.
+5. Reset the local workspace in Settings to repeat the demonstration with synthetic data.
+
+### Engineering choices and trade-offs
+
+| Choice | Benefit | Limitation |
+| --- | --- | --- |
+| Browser demo without external credentials | Reproducible first-run walkthrough | Does not validate connected infrastructure |
+| Supabase-backed alternative | Separates persistent storage and server-side analysis | Requires deployment, access-control and privacy verification |
+| Deterministic scoring fallback | Allows analysis when an optional AI provider fails | Consistency is not evidence of fairness or accuracy |
+| Simulated device input | Enables software development without physical hardware | Cannot establish sensor accuracy or battery endurance |
+
+The preliminary five-person study is documented in [research/user-testing.md](research/user-testing.md); raw measurements and detection denominators are unavailable. The [technical manuscript](docs/technical-manuscript.md) separates this historical evidence from proposed validation. See [citation metadata](CITATION.cff) and [release gates](docs/release-preparation.md) for publication status.
 
 ## Hardware and software boundary
 
@@ -94,6 +132,7 @@ You can reset or wipe the local demo workspace anytime under **Settings → Gene
 
 ## Scripts
 
+- `npm test` — Run Vitest regression tests
 - `npm run dev` — Start Vite development server
 - `npm run typecheck` — Run TypeScript type checking
 - `npm run lint` — Run ESLint
