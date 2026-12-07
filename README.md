@@ -1,5 +1,9 @@
 # (Project) ContribuTrack — IoT & AI Contribution Analytics
 
+[![README views](https://hits.sh/github.com/kasanket64-prog/contributrack.svg?label=README%20views)](https://hits.sh/github.com/kasanket64-prog/contributrack/)
+
+<sub>Third-party README hit counter; not GitHub unique visitors or historical traffic.</sub>
+
 ContribuTrack is a team-workspace prototype combining session records, document metrics and device observations with contribution scoring. Scores are indicators for review, not validated measures of individual effort or fairness.
 
 
