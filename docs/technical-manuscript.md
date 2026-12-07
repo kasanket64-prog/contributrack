@@ -12,6 +12,15 @@ Group activity records can be scattered across meetings, documents and informal 
 
 Group activity records can be scattered across meetings, documents and informal recollections. The system organizes observations for review without claiming that they objectively measure effort. The objective is to document the implemented software architecture and establish a reproducible evaluation protocol, not to assert independently demonstrated real-world effectiveness.
 
+### Related research — selected references
+
+Amershi et al. (2019) present guidelines for human-AI interaction. These provide a basis for evaluating whether contribution indicators communicate limitations and allow correction. Lee and See (2004) discuss appropriate reliance on automation; this motivates keeping review with people rather than equating sensor observations with effort. Neither work validates ContribuTrack's scoring or hardware.
+
+- Amershi, S., et al. (2019). Guidelines for Human-AI Interaction. https://doi.org/10.1145/3290605.3300233
+- Lee, J. D., & See, K. A. (2004). Trust in automation: Designing for appropriate reliance. https://doi.org/10.1518/hfes.46.1.50_30392
+
+This is a focused background discussion, not a systematic literature review.
+
 ## 2. System design and implementation
 
 React and TypeScript provide a workspace with local browser demo mode or Supabase-backed storage and edge functions. A proposed sensor device and a simulator supply observations. Deterministic scoring and optional AI providers produce review indicators.
@@ -50,4 +59,4 @@ The project provides a prototype and a basis for further evaluation. Its softwar
 - [docs/hardware-design.md](https://github.com/kasanket64-prog/contributrack/blob/main/docs/hardware-design.md)
 - [docs/user-journey.md](https://github.com/kasanket64-prog/contributrack/blob/main/docs/user-journey.md)
 
-These are project sources, not an external literature review. Pin references to the archived revision and add verified scholarly sources before submitting a research manuscript. See the repository's release preparation checklist for author, rights, privacy and archive review. DOI and license remain pending.
+These are project sources, distinct from the selected scholarly references above. Pin repository references to the archived revision before submission. See the repository's release preparation checklist for author, rights, privacy and archive review. DOI and license remain pending.
