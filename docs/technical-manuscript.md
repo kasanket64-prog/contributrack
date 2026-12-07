@@ -20,6 +20,16 @@ React and TypeScript provide a workspace with local browser demo mode or Supabas
 
 The repository describes a local demo and historical preliminary user testing involving five participants. The raw measurements and denominators are not available for independent verification. Physical device performance is not established.
 
+### Historical study and hardware scope
+
+The [preliminary study](../research/user-testing.md) describes five participants aged 18–24 performing session initiation, group activity and results review. Reported initiation success was 100%, voice detection 95%, and presence detection 98%. Detection denominators, ground truth, raw observations and exact revision are missing; these percentages cannot be interpreted as independently verified accuracy. Noise, lighting and network dependence were reported issues.
+
+The [hardware concept](hardware-design.md) includes ESP32-CAM, microphone, ESP8266/ESP32, MPU6050, OLED and 18650 battery. The INR 3,000 estimate is not a verified bill of materials. Firmware, wiring, battery endurance and physical integration remain unverified.
+
+### Reproduction and follow-up
+
+Run npm ci, npm test, npm run typecheck, npm run lint and npm run build in an isolated checkout. Use synthetic demo records and test missing observations, session recovery and score consistency. For future consented sensor studies, independently annotate events, report denominators and confusion matrices by noise/lighting condition, and separate usability from detection accuracy. Do not use presence or voice as ground truth for effort. Dependency remediation remains an open release gate.
+
 ## 4. Evaluation methodology
 
 Test workspace flows, simulator input, data provenance, scoring consistency and missing-input handling. A future consented study should evaluate usability and agreement with independently documented activity rather than treating biometric signals as ground truth.
