@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the repository or corresponding archived release."
+title: "ContribuTrack — IoT & AI Contribution Analytics"
+type: software
+authors:
+  - name: "ContribuTrack contributors"
+repository-code: "https://github.com/kasanket64-prog/contributrack"
+abstract: "Team workspace prototype with session, document and device observations, local simulation and contribution indicators for human review."
