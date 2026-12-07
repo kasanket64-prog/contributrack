@@ -19,7 +19,7 @@ jobs:
       - name: Resolve candidate dependencies
         run: |
           npm install --package-lock-only --ignore-scripts --save-exact pdfjs-dist@6.5.438
-          npm install --package-lock-only --ignore-scripts --save-dev --save-exact vitest@5.1.2
+          npm install --package-lock-only --ignore-scripts --save-dev --save-exact vitest@5.1.2 vite@7 @vitejs/plugin-react@5
           npm audit fix --package-lock-only --ignore-scripts
       - name: Audit candidate
         run: npm audit --audit-level=high
