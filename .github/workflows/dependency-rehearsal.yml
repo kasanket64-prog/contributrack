@@ -22,8 +22,10 @@ jobs:
           npm install --package-lock-only --ignore-scripts --save-dev --save-exact vitest@5.1.2 vite@7 @vitejs/plugin-react@5
           npm install --package-lock-only --ignore-scripts --save-dev --save-exact eslint@9 @eslint/js@9 typescript-eslint@8
           npm audit fix --package-lock-only --ignore-scripts --audit-level=high
+          npm pkg set 'overrides.sucrase.glob=^14.0.6'
+          npm install --package-lock-only --ignore-scripts
       - name: Audit candidate
-        run: npm audit --audit-level=high
+        run: npm audit --audit-level=low
       - run: npm ci
       - run: npm test
       - run: npm run typecheck
